@@ -126,52 +126,10 @@ Open your browser pointing to the LiveKit room you're using for the challenge.
 
 * * * * *
 
-🎥 Gameplay Flow (Sample)
--------------------------
 
-### GM:
+ 
 
-"Greetings, adventurer. What is your name?"
 
-### Player:
-
-"My name is Kartik."
-
-### GM:
-
-"Kartik... a worthy name.\
-You awaken in a misty ancient forest...
-
-1.  Inspect the satchel
-
-2.  Look around
-
-3.  Walk along the path\
-    What do you do?"
-
-### Player:
-
-"Option 2."
-
-### GM:
-
-"You scan the area... a distant branch snaps...
-
-1.  Investigate the sound
-
-2.  Stay alert and defensive
-
-3.  Restart the story (after turn 4)\
-    What do you do?"
-
-* * * * *
-
-📹 Demo Video
--------------
-
-(A placeholder where you will add your demo link or upload)
-
-* * * * *
 
 🏆 Challenge Info
 -----------------
